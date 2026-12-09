@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using ControlBecas.Utilidades;
 
 namespace ControlBecas.Modelos
 {
@@ -10,11 +11,19 @@ namespace ControlBecas.Modelos
     {
         private double _indiceAcademico;
 
+        [ColumnaReporte("Matrícula")]
         public string Matricula { get; set; }
+
+        [ColumnaReporte("Nombre")]
         public string Nombre { get; set; }
+
+        [ColumnaReporte("Estado")]
         public EstadoBeca Estado { get; set; }
+
+        [ColumnaReporte("Monto Mensual")]               
         public decimal MontoMensual { get; set; }
 
+        [ColumnaReporte("Índice Académico")]
         public double IndiceAcademico
         {
             get => _indiceAcademico;
