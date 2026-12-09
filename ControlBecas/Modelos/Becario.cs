@@ -33,8 +33,6 @@ namespace ControlBecas.Modelos
             if (string.IsNullOrWhiteSpace(nombre))
                 throw new ArgumentException("El nombre es obligatorio.");
 
-            Matricula = matricula;
-            Nombre = nombre;
             IndiceAcademico = indice; // Usa la validación de arriba
             MontoMensual = montoMensual;
             Estado = EstadoBeca.Activa;
