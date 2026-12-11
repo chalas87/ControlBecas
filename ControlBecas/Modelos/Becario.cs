@@ -45,6 +45,8 @@ namespace ControlBecas.Modelos
             IndiceAcademico = indice; // Usa la validación de arriba
             MontoMensual = montoMensual;
             Estado = EstadoBeca.Activa;
+            Matricula = matricula;
+            Nombre = nombre;
         }
 
         public abstract string ObtenerTipoBeca();
